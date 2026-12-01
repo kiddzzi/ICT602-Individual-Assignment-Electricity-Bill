@@ -32,7 +32,7 @@
             android:layout_height="wrap_content"
             android:autoLink="web"
             android:linksClickable="true"
-            android:text="https://github.com/kiddzzi/Electricity-Bill-Estimator-ICT602-assg1-/tree/main" />
+            android:text="https://github.com/kiddzzi/ICT602-Individual-Assignment-Electricity-Bill" />
 
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="16dp" android:background="@color/colorLight"
